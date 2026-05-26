@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            fx:controller="com.smartenergy.controller.MainController" prefWidth="1000" prefHeight="700"
+            xsi:schemaLocation="http://javafx.com/fxml
+http://javafx.com/fxml ">
+
+    <!-- MENU GAUCHE -->
+    <left>
+        <VBox spacing="10" style="-fx-background-color: #2c3e50; -fx-padding: 20;">
+            <Label text="Smart Energy" style="-fx-text-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+            <Separator/>
+            <Button text="Tableau de bord" fx:id="btnDashboard" maxWidth="Infinity"
+                    onAction="#afficherDashboard"/>
+            <Button text="Bâtiments" fx:id="btnBatiments" maxWidth="Infinity"
+                    onAction="#afficherBatiments"/>
+            <Button text="Consommations" fx:id="btnConsommations" maxWidth="Infinity"
+                    onAction="#afficherConsommations"/>
+            <Button text="Graphiques" fx:id="btnGraphiques" maxWidth="Infinity"
+                    onAction="#afficherGraphiques"/>
+            <Button text="Analyses" fx:id="btnAnalyses" maxWidth="Infinity"
+                    onAction="#afficherAnalyses"/>
+        </VBox>
+    </left>
+
+    <!-- CONTENU PRINCIPAL -->
+    <center>
+        <StackPane fx:id="contenuPrincipal" style="-fx-padding: 20;">
+            <Label text="Bienvenue dans Smart Energy Manager"
+                   style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+        </StackPane>
+    </center>
+
+</BorderPane>
